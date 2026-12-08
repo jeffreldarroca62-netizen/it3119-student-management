@@ -31,11 +31,9 @@ This project is designed to help manage student information in an organized and 
 ## Links
 
 **Live System:**
-Paste your Vercel website URL here.
-
+https://vercel.com/jeff-8872
 **Repository:**
-Paste your GitHub repository URL here.
-
+https://github.com/jeffreldarroca62-netizen/it3119-student-management
 ## Local Setup
 
 1. Clone or download this repository.
